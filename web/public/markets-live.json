@@ -1,38 +1,9 @@
 {
-  "generatedAt": "2026-12-14T16:50:18.761Z",
-  "totalTvlUsd": 512763,
-  "totalIncomeTvl": 341714,
-  "totalFarmTvl": 22,
-  "totalLpTvl": 41229,
-  "totalLiquidityUsd": 41229,
-  "markets": [
-    {
-      "ticker": "fragSOL",
-      "name": "Fragmetric Restaked SOL",
-      "platform": "Jito Restaking",
-      "maturity": "2026-12-15",
-      "daysLeft": 1,
-      "status": "active",
-      "liquidityUsd": 41229,
-      "tvlUsd": 512763,
-      "incomeTvl": 341714,
-      "farmTvl": 22,
-      "lpTvl": 41229,
-      "idleTvl": 129797,
-      "liquidityTokens": 726,
-      "impliedApy": 0.031621135267119405,
-      "underlyingApy": 0.047935237544286524,
-      "ytPrice": 0.00006449880602210634,
-      "ptPrice": 0.9999355011939779,
-      "yieldExposure": 15504.162970974374,
-      "underlyingPrice": 56.8,
-      "pointsName": null,
-      "categories": [
-        "SOL",
-        "Staking"
-      ],
-      "ytMint": "6QfCZms1AaNSopVwNtmFxYMhXf66sCNHDe1SYeJNi4Rs",
-      "ptMint": "EpnRnWgUHjihKDkq2HjpCRWPQka1danSnMhorSGd99Lt"
-    }
-  ]
+  "generatedAt": "2026-12-15T21:10:43.410Z",
+  "totalTvlUsd": 0,
+  "totalIncomeTvl": 0,
+  "totalFarmTvl": 0,
+  "totalLpTvl": 0,
+  "totalLiquidityUsd": 0,
+  "markets": []
 }
